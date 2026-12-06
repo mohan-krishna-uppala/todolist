@@ -22,7 +22,7 @@ const App =()=>{
     <div className="title">Todo list</div>
     <div className='inputtodo'>
       <input type="text" value={task} onChange={(e)=>useTask(e.target.value)}/>
-      <button onClick={(e)=> handleAddTask(e)}>add task</button>
+      <button className="add-button" onClick={(e)=> handleAddTask(e)}>add task</button>
     </div>
     <div>
       <Todo/>
